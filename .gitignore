@@ -1,0 +1,9 @@
+__pycache__/
+.env
+
+dataset/*
+responses/
+.venv/
+outputs/
+.pytest_cache/
+dataset/
