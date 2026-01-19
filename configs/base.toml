@@ -1,0 +1,20 @@
+[env.taskset]
+id = "osintbench"
+split = "basic"
+
+[env.agent]
+max_turns = 30
+
+[env.agent.harness]
+id = "null"
+
+[env.agent.runtime]
+type = "subprocess"
+
+[env.taskset.task.judge]
+model = "google/gemini-2.5-flash"
+base_url = "https://openrouter.ai/api/v1"
+api_key_var = "OPENROUTER_API_KEY"
+
+[env.taskset.task.judge.sampling]
+temperature = 0
